@@ -95,12 +95,15 @@ window.PUBLICATIONS = [
       ]
     },
     {
-      "year": 2026,
-      "venue": "Preprint",
-      "badge": "Preprint",
-      "title": "Don't Retrain, Just Reuse: Recovering Dual-Target Molecules from Single-Target Diffusion Models",
-      "authors": "Qingyuan Zeng, Pengxiang Cai, Zixin Guan, Ziyang Chen, Anglin Liu, Lang Qin, Xinyao Lai, Jintai Chen",
-      "coFirstAuthors": [],
+      "year": 2027,
+      "venue": "AAAI",
+      "badge": "AAAI",
+      "title": "Evolutionary Search for Dual-Target Molecular Generation with Diffusion Models",
+      "authors": "Qingyuan Zeng, Pengxiang Cai, Zixin Guan, Ziyang Chen, Anglin Liu, Xinyao LAI, Jintai Chen",
+      "coFirstAuthors": [
+        "Qingyuan Zeng",
+        "Pengxiang Cai"
+      ],
       "correspondingAuthors": [
         "Jintai Chen"
       ],
@@ -920,11 +923,11 @@ window.PUBLICATIONS = [
       ]
     },
     {
-      "year": 2026,
-      "venue": "Preprint",
-      "badge": "Preprint",
-      "title": "Can Broad Biomedical Knowledge Be Contextualized into Scenario-Grounded Propositions?",
-      "authors": "Qingyuan Zeng, Ziyang Chen, Pengxiang Cai, Zixin Guan, Anglin Liu, Lang Qin, Xinyao Lai, Jintai Chen",
+      "year": 2027,
+      "venue": "ICLR",
+      "badge": "ICLR",
+      "title": "Can Broad Biomedical Knowledge Be Contextualized into Scenario-Grounded Knowledge?",
+      "authors": "Qingyuan Zeng, Ziyang Chen, Pengxiang Cai, Zixin Guan, Anglin Liu, Min Zhou, Ziqi Gong, Xinyao LAI, Jintai Chen",
       "coFirstAuthors": [],
       "correspondingAuthors": [
         "Jintai Chen"
