@@ -108,6 +108,7 @@ window.PUBLICATIONS = [
         "Jintai Chen"
       ],
       "paper": "https://arxiv.org/abs/2605.25681",
+      "code": "https://github.com/HKUSTGZ-ML4Health-Lab/REUSE",
       "tags": [
         "Generative AI",
         "Drug Design"
