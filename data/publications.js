@@ -229,7 +229,10 @@ window.PUBLICATIONS = [
       "badge": "ICLR",
       "title": "NEF-NET v2: Adapting Electrocardio Panorama in the Wild",
       "authors": "Zehui Zhan, Yaojun Hu, Jiajing Zhan, Wanchen Lian, Wanqing Wu, Jintai Chen",
-      "coFirstAuthors": [],
+      "coFirstAuthors": [
+        "Zehui Zhan",
+        "Yaojun Hu"
+      ],
       "correspondingAuthors": [
         "Wanqing Wu",
         "Jintai Chen"
